@@ -1,4 +1,4 @@
 function ComponteDePrueba() {
-  return <h1>Hello World</h1>
+  return <button>Boton</button>
 }
 export default ComponteDePrueba
