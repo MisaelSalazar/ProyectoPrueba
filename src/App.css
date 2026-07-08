@@ -1,0 +1,290 @@
+.crm {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: left;
+  color: var(--text);
+}
+
+.crm__header h1 {
+  margin: 4px 0;
+}
+
+.crm__eyebrow {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.crm__header p {
+  margin: 0;
+}
+
+.crm__message {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--accent-bg);
+  color: var(--text-h);
+}
+
+.crm__stats {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.stat-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+  background: var(--social-bg);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stat-card span {
+  font-size: 13px;
+}
+
+.stat-card strong {
+  color: var(--text-h);
+  font-size: 22px;
+}
+
+.crm__grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.panel {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+  background: var(--bg);
+}
+
+.panel__heading,
+.panel__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.panel h2 {
+  margin: 0;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form__row {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+select,
+textarea {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text-h);
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+button {
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  padding: 10px 12px;
+  font-weight: 600;
+  background: var(--accent);
+  color: #fff;
+}
+
+.button--ghost {
+  background: transparent;
+  border-color: var(--border);
+  color: var(--text-h);
+}
+
+.button--danger {
+  background: #d94848;
+}
+
+.inventory-controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.search {
+  min-width: 280px;
+}
+
+.check {
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 780px;
+}
+
+th,
+td {
+  border-bottom: 1px solid var(--border);
+  padding: 10px 8px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  color: var(--text-h);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status {
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 9px;
+}
+
+.status--ok {
+  background: rgba(34, 197, 94, 0.12);
+  color: #16a34a;
+}
+
+.status--warn {
+  background: rgba(245, 158, 11, 0.16);
+  color: #d97706;
+}
+
+.actions {
+  text-align: right;
+}
+
+.empty {
+  text-align: center;
+  color: var(--text);
+  padding: 20px 8px;
+}
+
+.history {
+  margin-top: 14px;
+}
+
+.history h3 {
+  margin: 0 0 8px;
+  color: var(--text-h);
+  font-size: 16px;
+}
+
+.history ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.history li {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.history li div {
+  display: flex;
+  flex-direction: column;
+}
+
+.history li strong {
+  color: var(--text-h);
+}
+
+.history li span {
+  font-size: 12px;
+}
+
+.badge {
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 4px 8px;
+}
+
+.badge--in {
+  background: rgba(34, 197, 94, 0.16);
+  color: #16a34a;
+}
+
+.badge--out {
+  background: rgba(239, 68, 68, 0.16);
+  color: #dc2626;
+}
+
+.muted {
+  color: var(--text);
+  font-size: 14px;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .crm {
+    padding: 20px;
+  }
+
+  .crm__stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .crm__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search {
+    min-width: 100%;
+  }
+}
